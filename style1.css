@@ -1,0 +1,329 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding-bottom: 100px;
+}
+
+.FlexGrid_title{
+    color: #000;
+    font-size: 40px;
+    padding: 20px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.logo-box img{
+    display: block;
+    height: 40px;
+    width: auto;
+}
+
+.menu-item{
+    font-size: 18px;
+    color: #000;
+    cursor: pointer;
+}
+
+.menu-item:hover{ 
+    color: #555; 
+}
+
+.active{ 
+    color: #977b9f; 
+}
+
+.premium-title{
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+
+.premium-text{
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+.plan-name{
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.plan-price{
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.plan-period{
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.get-plan-button{
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 15px 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-wrapper .get-plan-button:hover,
+.card-wrapper_grid .get-plan-button:hover{
+    opacity: 0.6;
+}
+
+.main_flex{
+    width: 1351px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    width: 95%;
+}
+
+.menu-box{
+    display: flex;
+    gap: 40px;
+}
+
+.content_flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 700px;
+    width: 100%;
+    background-color: #393646;
+}
+
+.premium-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.cards-container{
+    display: flex;
+    gap: 50px;
+    height: 500px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-wrapper{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 260px;
+}
+
+.card-floating-header{
+    position: absolute;
+    top: -80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 20px;
+    width: 220px;
+    padding: 30px 0px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+.card-main-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    width: 100%;
+    padding: 120px 10px 30px 20px;
+    z-index: 1;
+}
+
+.features-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 40px;
+    font-family: monospace;
+    letter-spacing: -1px;
+}
+
+
+.main_grid{
+    width: 1351px;
+    display: grid;
+    justify-items: center;
+}
+
+.header_grid{
+    display: grid;
+    grid-template-columns: auto auto; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    width: 95%;
+    box-sizing: border-box;
+}
+
+.menu-box_grid{
+    display: grid;
+    grid-auto-flow: column;
+    gap: 40px;
+}
+
+.content_grid{
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    height: 800px;
+    width: 100%;
+    background-color: #393646;
+}
+
+.premium-section_grid{
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    color: #fff;
+    width: 100%;
+    margin-bottom: 120px;
+}
+
+.cards-container_grid{
+    display: grid;
+    grid-template-columns: repeat(4, auto); 
+    gap: 50px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-wrapper_grid{
+    position: relative;
+    display: grid;
+    justify-items: center;
+    width: 260px;
+}
+
+.card-floating-header_grid{
+    position: absolute;
+    top: -80px;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    background-color: #fff;
+    border-radius: 20px;
+    width: 220px;
+    padding: 30px 0px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+.card-main-body_grid{
+    display: grid;
+    justify-items: center;
+    border-radius: 20px;
+    width: 100%;
+    padding: 120px 10px 30px 20px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.features-list_grid{
+    display: grid;
+    justify-items: center;
+    gap: 12px; 
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 40px;
+    font-family: monospace;
+    letter-spacing: -1px;
+}
+
+.style-purple .card-main-body, 
+.style-purple .card-main-body_grid{ 
+    background-color: #8675a9; 
+}
+
+.style-purple .plan-name, 
+.style-purple .plan-price, 
+.style-purple .get-plan-button,
+.style-purple .plan-period{ 
+    color: #8675a9; 
+}
+
+
+.style-green .card-main-body,
+.style-green .card-main-body_grid{ 
+    background-color: #53b895; 
+}
+
+.style-green .plan-name, 
+.style-green .plan-price, 
+.style-green .get-plan-button,
+.style-green .plan-period{ 
+    color: #53b895; 
+}
+
+
+.style-blue .card-main-body,
+.style-blue .card-main-body_grid{ 
+    background-color: #3994d6; 
+}
+
+.style-blue .plan-name, 
+.style-blue .plan-price, 
+.style-blue .get-plan-button,
+.style-blue .plan-period{ 
+    color: #3994d6; 
+}
+
+.style-orange .card-main-body,
+.style-orange .card-main-body_grid{ 
+    background-color: #eb9c4d; 
+}
+
+.style-orange .plan-name, 
+.style-orange .plan-price, 
+.style-orange .get-plan-button,
+.style-orange .plan-period{ 
+    color: #eb9c4d; 
+}
